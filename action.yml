@@ -1,5 +1,5 @@
 name: 'REST Lens API Evaluation'
-description: 'Evaluate OpenAPI specifications against REST Lens best practices and post results to PRs'
+description: '[DEPRECATED — replaced by the REST Lens GitHub App integration; targets a removed API and no longer works] Evaluate OpenAPI specifications against REST Lens best practices and post results to PRs'
 author: 'REST Lens'
 
 branding:

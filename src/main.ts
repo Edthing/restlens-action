@@ -46,6 +46,12 @@ interface ViolationsResponse {
 
 async function run(): Promise<void> {
   try {
+    core.warning(
+      "The REST Lens GitHub Action is DEPRECATED and no longer maintained. " +
+        "It targets a removed API and will not work against the current REST Lens backend. " +
+        "Use the REST Lens GitHub App integration instead.",
+    );
+
     // Get inputs
     const apiToken = core.getInput("api-token", { required: true });
     const specPath = core.getInput("spec-path", { required: true });

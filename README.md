@@ -1,5 +1,12 @@
 # REST Lens GitHub Action
 
+> [!WARNING]
+> **DEPRECATED — no longer maintained.** This action targets a legacy API surface
+> (`api.restlens.dev` / `/v1/specifications` / `/github-app/pr-feedback`) that no longer
+> exists and will not work against the current REST Lens backend. It has been **replaced by
+> the REST Lens GitHub integration** (install the REST Lens GitHub App on your repository),
+> which posts PR reviews automatically. Do not use this action for new setups.
+
 Evaluate your OpenAPI specifications against REST Lens best practices directly in your CI/CD pipeline.
 
 ## Features
